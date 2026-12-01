@@ -104,3 +104,6 @@ export PATH
 if [[ -o interactive && -t 0 && -n ${TTY-} ]]; then
     export GPG_TTY="$TTY"
 fi
+
+# This makes it possible to use virsh CLI without sudo:
+export LIBVIRT_DEFAULT_URI=qemu:///system
