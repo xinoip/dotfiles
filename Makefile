@@ -21,3 +21,7 @@ apply-root:
 .PHONY: sync-nvim-pack-lock
 sync-nvim-pack-lock:
 	cp ~/.config/nvim/nvim-pack-lock.json ./home/dot_config/nvim/
+
+.PHONY: git-setup
+git-setup:
+	git config diff.age.textconv "chezmoi decrypt"

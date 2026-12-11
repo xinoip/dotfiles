@@ -1,0 +1,2 @@
+# Transparently view encrypted age files in diffs. Needs `make git-setup`.
+*.age diff=age
