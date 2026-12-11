@@ -10,6 +10,10 @@ apply:
 status:
 	chezmoi status
 
+.PHONY: diff
+diff:
+	chezmoi diff
+
 .PHONY: apply-root
 apply-root:
 	 sudo chezmoi -S system -D / apply
