@@ -68,7 +68,7 @@ pio_helper_get_sudo() {
 
 # Add the YubiKey to ssh-agent if it's not already there.
 pio_helper_add_yubikey() {
-    local key_pub_path="$HOME/.ssh/personal/yubikey.pub"
+    local key_pub_path="$HOME/.ssh/keys/yubikey.pub"
     local key_pub_info
     if ! key_pub_info=$(ssh-keygen -lf "$key_pub_path" 2>/dev/null); then
         print -r -- "❔ Unable to read YubiKey public key: $key_pub_path"
