@@ -4,5 +4,7 @@
       "base": "10.240.0.0/16",
       "size": 24
     }
-  ]
+  ],
+  "firewall-backend": "nftables",
+  "ip": "127.0.0.1"
 }
