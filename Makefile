@@ -6,6 +6,10 @@ all: apply
 apply:
 	chezmoi apply
 
+.PHONY: status
+status:
+	chezmoi status
+
 .PHONY: apply-root
 apply-root:
 	 sudo chezmoi -S system -D / apply
