@@ -5,6 +5,7 @@ set -euo pipefail
 . "$ZDOTDIR/configs/05_helpers.sh"
 . "$ZDOTDIR/configs/06_theme.sh"
 . "$ZDOTDIR/configs/07_prompt.sh"
+. "$ZDOTDIR/configs/08_ssh_agent.sh"
 . "$ZDOTDIR/configs/81_pio_status.sh"
 . "$ZDOTDIR/configs/82_pio_listeners.sh"
 . "$ZDOTDIR/configs/83_pkg.sh"
