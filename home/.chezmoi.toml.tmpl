@@ -1,4 +1,8 @@
+{{- $profile := promptChoiceOnce . "profile" "profile" (list "workstation" "vm") -}}
 encryption = "age"
 [age]
     identity = "{{ .chezmoi.sourceDir }}/key.txt"
     recipient = "age1a8lakavfve47dfmuultftmh25uphqhqqsnz22w058t4mj9dgfyssxj622w"
+
+[data]
+    profile = {{ $profile | quote }}

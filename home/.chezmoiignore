@@ -1,1 +1,18 @@
 key.txt
+
+{{ if eq (index . "profile" | default "workstation") "vm" }}
+
+.config/git/
+.ssh/
+
+.config/MangoHud/
+.config/mpv/
+.config/pulse/
+.local/share/applications/
+.local/share/icons/
+.local/bin/adb
+.local/bin/color-test-24bit.sh
+
+.config/topgrade.toml
+.config/containers/
+{{ end }}
