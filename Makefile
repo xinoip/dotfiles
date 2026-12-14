@@ -18,6 +18,10 @@ diff:
 apply-root:
 	 sudo chezmoi -S system -D / apply
 
+.PHONY: apply-root-vm
+apply-root-vm:
+	 sudo chezmoi -S system -D / --override-data '{"profile":"vm"}' apply
+
 .PHONY: sync-nvim-pack-lock
 sync-nvim-pack-lock:
 	cp ~/.config/nvim/nvim-pack-lock.json ./home/dot_config/nvim/

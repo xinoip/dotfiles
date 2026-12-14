@@ -1,0 +1,4 @@
+{{ if eq (index . "profile" | default "workstation") "vm" }}
+etc/docker/
+etc/sysctl.d/
+{{ end }}
